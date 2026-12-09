@@ -49,23 +49,40 @@
             "title": "Items",
             "type": "array"
           },
+          "pricing": {
+            "$ref": "#/components/schemas/Pricing"
+          },
           "status": {
             "title": "Status",
             "type": "string"
-          },
-          "total_price": {
-            "title": "Total Price",
-            "type": "number"
           }
         },
         "required": [
           "id",
           "status",
-          "total_price",
+          "pricing",
           "currency",
           "items"
         ],
         "title": "Order",
+        "type": "object"
+      },
+      "Pricing": {
+        "properties": {
+          "tax": {
+            "title": "Tax",
+            "type": "number"
+          },
+          "total": {
+            "title": "Total",
+            "type": "number"
+          }
+        },
+        "required": [
+          "total",
+          "tax"
+        ],
+        "title": "Pricing",
         "type": "object"
       },
       "ValidationError": {

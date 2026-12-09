@@ -14,18 +14,23 @@ class Item(BaseModel):
     quantity: int
 
 
+class Pricing(BaseModel):
+    total: float
+    tax: float
+
+
 class Order(BaseModel):
     id: int
     status: str
-    total_price: float
+    pricing: Pricing
     currency: str
     items: List[Item]
 
 
 _ORDERS = {
-    1: {"id": 1, "status": "paid", "total_price": 42.5, "currency": "USD",
+    1: {"id": 1, "status": "paid", "pricing": {"total": 42.5, "tax": 3.5}, "currency": "USD",
         "items": [{"sku": "A-1", "quantity": 2}]},
-    2: {"id": 2, "status": "pending", "total_price": 10.0, "currency": "USD",
+    2: {"id": 2, "status": "pending", "pricing": {"total": 10.0, "tax": 0.8}, "currency": "USD",
         "items": [{"sku": "B-7", "quantity": 1}]},
 }
 
