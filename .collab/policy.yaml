@@ -1,0 +1,5 @@
+auto_publish: contracts_only
+allow_negotiation: false
+redact_paths: ["**/.env*", "secrets/**"]
+max_inject_tokens: 1500
+daily_budget_usd: 2.0
