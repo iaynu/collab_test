@@ -1,0 +1,7 @@
+# 팀원 부가 정보(선택). id는 OWNERS의 ID와 같아야 한다.
+members:
+  - id: "yj"
+    name: "yj"
+    admin: true
+  - id: "mate"
+    name: "mate"

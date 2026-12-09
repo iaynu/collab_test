@@ -1,0 +1,10 @@
+# collab-engine 계약 목록 (collab init-repo가 생성). 커밋해서 팀이 함께 쓴다.
+# 계약 파일이 바뀌는 커밋을 하면 consumers의 팀원 AI에게 영향 위치가 전달된다.
+contracts:
+  - id: "backend-openapi"
+    type: openapi
+    path: "backend/openapi.json"
+    owner: "yj"
+    consumers:
+      - owner: "mate"
+        globs: ["web/src/**"]
