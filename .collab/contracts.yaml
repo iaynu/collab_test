@@ -1,9 +1,0 @@
-contracts:
-  - id: orders-api
-    type: openapi
-    path: backend/openapi.json
-    owner: dev_a
-    consumers:
-      - owner: dev_b
-        ref: feat/web-orders     # 소비자가 현재 작업 중인 브랜치를 검색한다(없으면 main)
-        globs: ["web/src/**"]

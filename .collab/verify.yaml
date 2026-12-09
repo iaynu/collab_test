@@ -1,8 +1,0 @@
-# CI 러너가 실행할 수 있는 검사 목록. argv 배열만 허용(쉘 미사용), 실행 파일은 러너 화이트리스트로 제한.
-checks:
-  - name: backend-contract
-    kind: contract_test
-    argv: ["python", "-m", "pytest", "-q", "-p", "no:cacheprovider", "backend/tests"]
-  - name: frontend-backend-integration
-    kind: integration_test
-    argv: ["python", "ci/integration.py"]

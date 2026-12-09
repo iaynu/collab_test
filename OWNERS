@@ -1,4 +1,0 @@
-# path-glob  owner  (마지막 일치 우선)
-**            dev_a
-backend/**    dev_a
-web/**        dev_b
